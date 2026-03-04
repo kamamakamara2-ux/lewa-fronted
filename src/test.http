@@ -1,0 +1,11 @@
+### Register new admin user
+POST https://lewa-backend-production.up.railway.app/auth/register
+Content-Type: application/json
+
+{
+  "name": "Lewa Admin",
+  "email": "admin@lewa.com",
+  "password": "lewa1234",
+  "role": "admin",
+  "phone": "0712345678"
+}
